@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Desafio das Cores</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>Desafio das Cores</h1>
+    <h2>Ranking🏆</h2>
+    <ul id="ranking-list"></ul>
+    <input type="text" id="nome" placeholder="Digite seu nome..." />
+    <br />
+
+
+    <div id="mostrarNome" style="display: none;"></div>
+    <div id="pontuacao" style="display: none;"></div>
+    <div id="time" style="display: none;"></div>
+    <button id="botao" onclick="startGame()">Jogar</button>
+    <div id="cor" style="display: none;"></div>
+    <div id="grid"></div>
+    <div id="resposta"></div>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
